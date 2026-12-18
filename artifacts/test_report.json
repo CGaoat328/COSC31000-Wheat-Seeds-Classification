@@ -1,0 +1,33 @@
+{
+  "Kama": {
+    "precision": 0.7,
+    "recall": 0.7,
+    "f1-score": 0.7,
+    "support": 10.0
+  },
+  "Rosa": {
+    "precision": 0.9,
+    "recall": 0.8181818181818182,
+    "f1-score": 0.8571428571428571,
+    "support": 11.0
+  },
+  "Canadian": {
+    "precision": 0.8333333333333334,
+    "recall": 0.9090909090909091,
+    "f1-score": 0.8695652173913043,
+    "support": 11.0
+  },
+  "accuracy": 0.8125,
+  "macro avg": {
+    "precision": 0.8111111111111112,
+    "recall": 0.8090909090909091,
+    "f1-score": 0.808902691511387,
+    "support": 32.0
+  },
+  "weighted avg": {
+    "precision": 0.8145833333333333,
+    "recall": 0.8125,
+    "f1-score": 0.8123059006211181,
+    "support": 32.0
+  }
+}
