@@ -33,7 +33,7 @@ Use a Python version supported by TensorFlow (training used Python 3.13.7).
 Install dependencies with `python -m pip install -r requirements.txt`.
 Launch with `python -m streamlit run app.py`.
 
-To reproduce training, install dependencies with `python -m pip install -r requirements-training.txt` and run `COSC31000_Final_Project.ipynb` from the first cell. The notebook exports a separate `wheat-seeds-project/` folder.
+To reproduce training, install dependencies with `python -m pip install -r requirements-training.txt` and open `COSC31000_Final_Project.ipynb` from the repository root (the directory containing `app.py` and `data/`). Run the cells in order. The notebook reuses the checked-in `app.py` and exports a separate `wheat-seeds-project/` inference folder. To reproduce training again, use the notebook in the original repository, not the export folder.
 To inspect experiment tracking, run `mlflow ui --backend-store-uri sqlite:///mlflow.db` from the training notebook directory. The MLflow database is local and is recreated by running the notebook.
 
 ## Deployment
