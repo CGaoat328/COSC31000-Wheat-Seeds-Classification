@@ -45,5 +45,3 @@ The inference interface is built for Streamlit Community Cloud using `app.py` an
 The dataset is small, and the holdout contains only 32 kernels. Results may not generalize to other populations or measurement methods. Softmax outputs are not calibrated confidence estimates. This is an educational classifier, not a laboratory identification tool.
 
 ## Acknowledgments
-
-ChatGPT was used to assist with project development, code review and documentation.
