@@ -46,4 +46,4 @@ The dataset is small, and the holdout contains only 32 kernels. Results may not 
 
 ## AI assistance
 
-ChatGPT assisted with project development guidance and documentation review. Course-specific AI-use and disclosure requirements must still be checked.
+ChatGPT was used to assist with project development, code review and documentation.
